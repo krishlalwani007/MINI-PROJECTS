@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Player</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="music.css">
+</head>
+<body>
+    <div class="player-wrapper">
+        <div class="player">
+            <h1 class="app-title">Music Player</h1>
+
+            <div class="now-playing">
+                <div class="cover"></div>
+                <div class="song-info">
+                    <div id="song-title" class="song-title">Title</div>
+                    <div id="song-artist" class="song-artist">Artist</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="prev-btn" class="control-btn">⏮</button>
+                <button id="play-btn" class="control-btn main">▶</button>
+                <button id="next-btn" class="control-btn">⏭</button>
+            </div>
+
+            <div class="progress-section">
+                <span id="current-time" class="time">0:00</span>
+                <input type="range" id="progress-bar" min="0" max="100" value="0">
+                <span id="duration" class="time">0:00</span>
+            </div>
+
+            <div class="volume-section">
+                <span class="volume-icon">🔊</span>
+                <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.8">
+            </div>
+
+            <div class="upload-section">
+                <label for="file-input" class="upload-label">Add Songs</label>
+                <input type="file" id="file-input" accept="audio/*" multiple>
+            </div>
+
+            <div class="playlist-container">
+                <h2 class="playlist-title">Playlist</h2>
+                <ul id="playlist" class="playlist"></ul>
+            </div>
+        </div>
+    </div>
+
+    <audio id="audio"></audio>
+    <script src="music.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px;
+    border-radius: 20px;
+    width: 380px;
+    text-align: center;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+.container h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+
+.inputs {
+    margin: 20px 0;
+}
+
+.inputs label {
+    font-size: 15px;
+}
+
+.inputs input {
+    padding: 12px;
+    width: 100%;
+    border-radius: 12px;
+    border: none;
+    margin-top: 10px;
+    background: #333;
+    color: white;
+    outline: none;
+}
+
+
+#startBtn {
+    background: #00c8ff;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+    transition: 0.3s ease;
+}
+
+#startBtn:hover {
+    background: #00e0ff;
+    transform: scale(1.05);
+}
+
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 30px;
+    font-size: 18px;
+}
+
+
+.timer div {
+    background: #222;
+    padding: 18px 0;
+    border-radius: 12px;
+    width: 80px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.5);
+    transition: 0.2s ease;
+}
+
+
+.timer span {
+    display: block;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+
+#message {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff5252;
+}
